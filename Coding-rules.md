@@ -31,6 +31,21 @@ Classes may hold structs inside their scope. in that case, the struct(s) should 
 | Parameter               | camelCase        | int p_step = 1                            |                                        |
 | Constant                | UPPER_SNAKE_CASE | const float MOVEMENT_SPEED = 1f;          | -                                      |
 
+It is possible to prefix variable names to give more informations on their type. For instance, a boolean could be named `bIsEnabled`, a pointer could be named `pChild`. This is not mandatory.
+
+`auto` is allowed when the type is easy to understand.
+
+```cpp
+// good exemples:
+auto e = new MyClass(); // we know that e will be of type MyClass since it's repeated right after
+auto e = std::make_unique<MyClass>(); // same, we repeated the class name just after
+for(auto& e : elements) // non-obvious case, but it allows you to not writing the iterator type, which makes the code much more readable
+
+// bad exemples:
+auto e = GetSomething(); // GetSomething() type isn't immediately visible
+auto e = "hello"; // non-obvious and misleading
+```
+
 ### Classes
 |                  | Style        | Exemple                 | Other                                                                                                                                                                                       |
 |------------------|--------------|-------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
