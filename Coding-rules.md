@@ -2,8 +2,6 @@
 
 # Coding rules and good practices
 
-## Outils de développement
-
 ## Namespaces
 Every class should be contained in a namespace. Overall, we should have namespaces for every easy to identify code group. If the project has an architecture like this:
 
