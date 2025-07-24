@@ -70,10 +70,12 @@ Const need to be used whenever it's possible. If you want to make a const variab
 ## Getters/Setters
 Accessing/editing private data should be done through getters and setters. 
 
+## Macro functions
+Those are to avoid most of the time. If you need one, try to think if it's possible to write a template<T> inline function(){} instead.
+
 ## Other
 For functions that are extremely small (one liners, getters, setters), the function can be inlined to improve performance [(more on that here)](https://learn.microsoft.com/en-us/cpp/cpp/inline-functions-cpp?view=msvc-170).
 `inline int GetData() { return data; };`
-It can also be applied to macro function which are to avoid most of the time.
 
 Methods whose sole purpose is to return data (getters, for instance) should be marked as [[nodiscard]]
 `[[nodiscard]] inline int GetSize() { return size; };`
