@@ -56,8 +56,8 @@ auto e = "hello"; // non-obvious and misleading
 ### Fonctions
 |               | Style      | Exemple                         | Remarque                                                                                                                                                       |
 |---------------|------------|---------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Getter/Setter | PascalCase | public float Speed() {get;set;} | Pas de Getters/Setters comme en java, utilisez les properties https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/properties |
-| Général       | PascalCase | public static Init(float seed)  | Préciser private explicitement. Les valeurs par défaut sont à éviter, ou devront être à documenter PRECAUTIONNEUSEMENT.                                        |
+| Getter/Setter | PascalCase | public float Speed() {get;set;} |  |
+| Général       | PascalCase | public static Init(float seed)  | Avoid default values when possible. If not possible, put them as a comment in the implementation                                        |
 
 ## Naming
 All variables and classes should have a significative name, giving informations on what the class does. Do not name anything "a" or "num". The only exception to this will be indices in for loops.\
