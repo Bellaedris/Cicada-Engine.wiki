@@ -63,12 +63,17 @@ auto e = "hello"; // non-obvious and misleading
 All variables and classes should have a significative name, giving informations on what the class does. Do not name anything "a" or "num". The only exception to this will be indices in for loops.\
 A function returning a boolean should be name "Is", followed by what the function is actually checking.
 
+## Const
+Const need to be used whenever it's possible. If you want to make a const variable with a const pointer the syntax is as followed
+`const Type * const myVar;`
+
 ## Getters/Setters
 Accessing/editing private data should be done through getters and setters. 
 
 ## Other
-For functions that are extremely small (one liners, getters, setters), the function can be inlined to improve performance [(more on that here)](https://learn.microsoft.com/en-us/cpp/cpp/inline-functions-cpp?view=msvc-170). 
+For functions that are extremely small (one liners, getters, setters), the function can be inlined to improve performance [(more on that here)](https://learn.microsoft.com/en-us/cpp/cpp/inline-functions-cpp?view=msvc-170).
 `inline int GetData() { return data; };`
+It can also be applied to macro function which are to avoid most of the time.
 
 Methods whose sole purpose is to return data (getters, for instance) should be marked as [[nodiscard]]
 `[[nodiscard]] inline int GetSize() { return size; };`
